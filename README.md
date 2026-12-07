@@ -1,18 +1,17 @@
 # Hi 👋
 
-I'm a **Bioinformatician transitioning into platform / DevOps engineering**, based in **Cardiff, UK**.
+I'm an **AI Supercomputing Infrastructure Engineer** at the **Bristol Centre for Supercomputing (BriCS)**, based in **Cardiff, UK**.
 
-I've spent the last 7+ years analysing high-dimensional biomedical data (multi-omics, single-cell, proteomics, EHR) on HPC clusters. 
-These days I'm also running a **Talos Linux + Flux GitOps Kubernetes cluster** at home — now provisioned end-to-end with **OpenTofu** (`siderolabs/talos` + `bpg/proxmox`), migrating my self-hosted services onto it, and writing about the journey. 
-
-Currently looking for **Research Software Engineer, Platform Engineer, or DevOps roles** — UK-remote or Cardiff-local.
-
-- 🏠 **Homelab repo (GitOps K8s + self-hosted services):** [H-Mateus/homelab](https://github.com/H-Mateus/homelab)
-- 📖 **Blog series on the homelab:** [mateusharrington.com](https://mateusharrington.com/blog/2026-05-23-homelab-k8s-journey/)
+Before that I spent 7+ years as a bioinformatician analysing high-dimensional biomedical data (multi-omics, single-cell, proteomics, EHR) on HPC clusters, so I've seen supercomputing from the user's side of the queue too.
 
 ---
 
 ## Toolbox
+
+**HPC & Supercomputing**  
+![SLURM](https://img.shields.io/badge/SLURM-HPC-111111?style=flat)
+![Apptainer](https://img.shields.io/badge/Apptainer-5A45FF?style=flat&logo=apptainer&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=111)
 
 **Platform & Infrastructure**  
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
@@ -30,21 +29,15 @@ Currently looking for **Research Software Engineer, Platform Engineer, or DevOps
 ![SOPS](https://img.shields.io/badge/SOPS-000000?style=flat)
 
 **Core**  
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
-**Data Pipelines / Reproducibility**  
-![Nextflow](https://img.shields.io/badge/Nextflow-0DC09D?style=flat&logo=nextflow&logoColor=white)
-![Apptainer](https://img.shields.io/badge/Apptainer-5A45FF?style=flat&logo=apptainer&logoColor=white)
-![SLURM](https://img.shields.io/badge/SLURM-HPC-111111?style=flat)
-![Quarto](https://img.shields.io/badge/Quarto-39729E?style=flat&logo=quarto&logoColor=white)
-
-**Linux / Data**  
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=111)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-111111?style=flat)
+
+**Pipelines & Reproducibility**  
+![Nextflow](https://img.shields.io/badge/Nextflow-0DC09D?style=flat&logo=nextflow&logoColor=white)
+![Quarto](https://img.shields.io/badge/Quarto-39729E?style=flat&logo=quarto&logoColor=white)
 
 **Editor**  
 ![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat&logo=neovim&logoColor=white)
@@ -53,26 +46,23 @@ Currently looking for **Research Software Engineer, Platform Engineer, or DevOps
 
 ## What I do
 
-- 🏗️ **Platform & infra:** GitOps Kubernetes (Talos + Flux), OpenTofu IaC for the cluster, zero-trust networking with Tailscale, ZFS/CSI persistent storage, observability with Prometheus + Grafana
-- 🧬 **Multi-omics & single-cell analysis** (snRNA-seq / scRNA-seq, proteomics, EHR)
-- ⚙️ **Reproducible pipelines on HPC** — workflow automation, containers, version control
-- 📈 **Statistical modelling** for biomedical questions (Bayesian + frequentist)
-- 🧑‍🏫 **Training & community** — R teaching, reproducibility workshops, open science
+- 🖥️ **AI supercomputing infrastructure** — supporting researchers running AI and HPC workloads at scale
+- 🏗️ **Platform & infra** — GitOps Kubernetes, infrastructure as code, observability
+- ⚙️ **Reproducible research computing** — containers, workflow automation, version control
+- 🧬 **Background in bioinformatics** — multi-omics and single-cell analysis, statistical modelling
+- 🧑‍🏫 **Training & community** — teaching, reproducibility workshops, open science
 
 ---
 
-## Currently working on
+## Side projects
 
-- Migrating self-hosted services from Docker Compose (TrueNAS) onto the GitOps Kubernetes cluster
-- Working toward **AWS Solutions Architect – Associate** certification
-- Structured study of **Go** and **Rust** (Boot.dev course series + small projects)
+- 🏠 **[Homelab](https://github.com/H-Mateus/homelab)** — a Talos Linux + Flux GitOps Kubernetes cluster on Proxmox, provisioned with OpenTofu and running my self-hosted services
+- 📖 **[Blog series](https://mateusharrington.com/blog/2026-05-23-homelab-k8s-journey/)** about building it
 
 ---
 
 ## Find me elsewhere
 
-- 🌐 [mateusharrington.com](https://mateusharrington.com) (site + blog)
+- 🌐 [mateusharrington.com](https://mateusharrington.com)
 - 💼 LinkedIn: [gmb-harrington](https://www.linkedin.com/in/gmb-harrington)
 - 🆔 ORCID: [0000-0001-6075-3619](https://orcid.org/0000-0001-6075-3619)
-
-If you're hiring for RSE, platform, or DevOps roles in the UK (remote or Cardiff), I'd love to hear from you.
